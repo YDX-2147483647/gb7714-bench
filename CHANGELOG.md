@@ -12,6 +12,12 @@ Changes to the processors that do not affect the results are marked with 👻.
 
 ## [Unreleased]
 
+### Changed
+
+Processors:
+
+- citum: 👻 Update from v0.84.0 to [v0.84.1](https://github.com/citum/citum-core/releases/tag/v0.84.1). ([#69](https://github.com/YDX-2147483647/gb7714-bench/pull/69))
+
 ## [2026-11-22](https://github.com/YDX-2147483647/gb7714-bench/releases/tag/2026-11-22)
 
 ### Changed
