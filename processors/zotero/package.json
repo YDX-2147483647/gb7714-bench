@@ -6,6 +6,6 @@
     "@citation-js/plugin-csl": "^0.9.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.2"
+    "@types/node": "^26.6.11"
   }
 }
