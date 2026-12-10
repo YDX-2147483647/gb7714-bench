@@ -18,6 +18,8 @@ Processors:
 
 - citum: 👻 Update from v0.84.0 to [v0.84.1](https://github.com/citum/citum-core/releases/tag/v0.84.1). ([#69](https://github.com/YDX-2147483647/gb7714-bench/pull/69))
 
+- zotero: 👻 Update citeproc-js from v2.4.63 to [v2.5.0](https://github.com/zotero/citeproc-js/blob/2.5.0/CHANGES.txt#L1-L19). ([#69](https://github.com/YDX-2147483647/gb7714-bench/pull/69))
+
 ## [2026-11-22](https://github.com/YDX-2147483647/gb7714-bench/releases/tag/2026-11-22)
 
 ### Changed
