@@ -22,7 +22,7 @@ def main []: nothing -> nothing {
         } else {
             let mirror = $url | str replace 'https://github.com/' $github_mirror
             print $"Downloading ($mirror) to ($filename)…"
-            http get ($mirror | url encode) | save $filepath
+            http get --raw ($mirror | url encode) | save $filepath
         }
     }
 

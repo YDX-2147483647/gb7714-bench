@@ -12,6 +12,14 @@ Changes to the processors that do not affect the results are marked with 👻.
 
 ## [Unreleased]
 
+### Fixed
+
+Styles:
+
+- 👻 Fetch CSL locales as plaintext files. ([#71](https://github.com/YDX-2147483647/gb7714-bench/pull/71))
+
+  CSL locales are XML. Previously, the files were slightly different from the upstream, because they were (accidentally) fetched as structured data and re-serialized. For example, in previous versions, `<locale xmlns="http://purl.org/net/xbiblio/csl" version="1.0" xml:lang="zh-CN">` in the upstream files was transformed into `<locale version="1.0" lang="zh-CN">`.
+  
 ## [2026-12-11](https://github.com/YDX-2147483647/gb7714-bench/releases/tag/2026-12-11)
 
 ### Changed
