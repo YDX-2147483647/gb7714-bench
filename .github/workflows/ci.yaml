@@ -48,6 +48,30 @@ jobs:
         env:
           CITUM_VERSION: v0.84.1
 
+      # The following two steps are only necessary for SILE, and SILE does not provide official support for Windows.
+      # https://github.com/sile-typesetter/sile/issues/410
+      - uses: cachix/install-nix-action@v32
+        with:
+          nix_path: nixpkgs=channel:nixos-unstable
+      - name: Setup sile
+        shell: bash
+        # SILE has not been updated for a while, so we just use the latest available cache and check the version.
+        #
+        # Note that the SILE Book recommends using apt + PPA to install on Ubuntu, but the latest build was for Ubuntu 24.04 and thus cannot be used in GitHub Actions (Ubuntu 26).
+        # https://github.com/sile-typesetter/sile/issues/2376
+        run: |
+          set -euxo pipefail
+          nix profile add nixpkgs#sile
+          sile --version
+
+          sile_version=$(echo 'SILE.version' | sile --quiet)
+          case "$sile_version" in
+            "$SILE_VERSION") ;;
+            *) echo "Expected SILE $SILE_VERSION" >&2; exit 1 ;;
+          esac
+        env:
+          SILE_VERSION: v0.15.13
+
       - uses: pnpm/action-setup@v6
         with:
           version: 11

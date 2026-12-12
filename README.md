@@ -48,7 +48,7 @@
 
 ### 引擎
 
-各引擎的测试脚本位于[`processors/`](./processors/)，版本信息总结于[网站`/version/`页](https://gb7714.zhtyp.top/version/)。
+各引擎的测试脚本位于[`processors/`](./processors/)，版本信息总结于[网站`/version/`页](https://gb7714.zhtyp.top/version/)。下面依次介绍这些引擎，大致按知名程度降序排列。
 
 - **[Zotero](./processors/zotero/main.ts)** 🔮
 
@@ -86,6 +86,14 @@
 
   Pandoc 支持多种文献处理方式。这里只测试`pandoc --citeproc`调用 [haskell citeproc](https://hackage.haskell.org/package/citeproc) 的方式，不测试它调用 LaTeX 的方式。
 
+- **[SILE](./processors/sile.nu)** 🔮
+
+  SILE 的 bibtex 包有 Lua 编程接口。调用接口生成 XML，然后从 XML 提取文本作为文献处理结果。
+
+  SILE 对数据源和样式有特殊要求，例如不允许`*.bib`中的键包含`.`。此项目做了适当修补，详见测试脚本。
+
+  SILE 尚未正式支持 Windows（[sile#410](https://github.com/sile-typesetter/sile/issues/410)），只能在 Ubuntu 上测试。
+
 - **[Citum](./processors/citum.nu)**
 
   Citum 有命令行接口，默认即按纯文本导出文献处理结果。
@@ -108,4 +116,4 @@
 
 ## 复现
 
-此项目支持在 Windows 和 Ubuntu 复现，具体步骤请参考[`ci.yaml`](./.github/workflows/ci.yaml)。
+此项目支持在 Windows 和 Ubuntu 复现（本身不支持 Windows 的引擎除外），具体步骤请参考[`ci.yaml`](./.github/workflows/ci.yaml)。
