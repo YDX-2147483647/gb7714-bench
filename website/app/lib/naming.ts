@@ -31,6 +31,7 @@ export function humanizeResultKey(key: Result.Key): string {
     "gbt7714-bibtex-style": "BibTeX",
     citum: "Citum",
     pandoc: "Pandoc",
+    sile: "SILE",
     typst: "Typst",
     "typst-citrus": "Citrus",
     "typst-gb7714-bilingual": "GB7714-bilingual",

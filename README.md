@@ -108,4 +108,4 @@
 
 ## 复现
 
-此项目支持在 Windows 和 Ubuntu 复现，具体步骤请参考[`ci.yaml`](./.github/workflows/ci.yaml)。
+此项目支持在 Windows 和 Ubuntu 复现（本身不支持 Windows 的引擎除外），具体步骤请参考[`ci.yaml`](./.github/workflows/ci.yaml)。

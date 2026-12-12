@@ -47,6 +47,16 @@ jobs:
           citum --version
         env:
           CITUM_VERSION: v0.84.1
+      - name: Setup sile
+        shell: bash
+        run: |
+          set -euxo pipefail
+          sudo add-apt-repository ppa:sile-typesetter/sile
+          sudo apt update
+          sudo apt install sile=$SILE_VERSION
+          sile --version
+        env:
+          SILE_VERSION: 0.15.13-1ppa1~ubuntu24.04
 
       - uses: pnpm/action-setup@v6
         with:

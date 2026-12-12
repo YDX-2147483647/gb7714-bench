@@ -34,6 +34,7 @@
     zotero: rgb("#CC2936"), // https://simpleicons.org/?q=zotero
     citum: rgb("#5F5F5A"), // https://citum.org `--graphite`
     pandoc: rgb("#4093DA"), // https://simpleicons.org/?q=pandoc
+    sile: black, // TODO
     typst: rgb("#239DAD"), // https://simpleicons.org/?q=typst
     typst-modern-nju-thesis: rgb("#63065f"), // https://www.nju.edu.cn
     typst-omni-gb7714: orange,
