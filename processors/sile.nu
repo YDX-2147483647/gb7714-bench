@@ -79,4 +79,6 @@ end
     | str replace --all '<bibBoxForIndent>' ''
     | str replace --all '</bibBoxForIndent>' ' '
     | str replace --all --regex '</?bib(URL|DOI)>' ''
+    # `&amp;` is the only XML escape used at present.
+    | str replace --all '&amp;' '&'
 }
