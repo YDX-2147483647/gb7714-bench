@@ -98,7 +98,7 @@ async function loadCiVersions(): Promise<Versions["ci"]> {
         steps: (
           | { uses: "pandoc/actions/setup@v1"; with: { version: string } }
           | { name: "Setup citum"; env: { CITUM_VERSION: `v${string}` } }
-          | { name: "Setup sile"; env: { SILE_VERSION: string } }
+          | { name: "Setup sile"; env: { SILE_VERSION: `v${string}` } }
           | { run: string }
           | { uses: string }
         )[];
@@ -119,9 +119,9 @@ async function loadCiVersions(): Promise<Versions["ci"]> {
     ).env.CITUM_VERSION.replace(/^v/, ""),
     sile: (
       steps.find((step) => "name" in step && step.name === "Setup sile") as {
-        env: { SILE_VERSION: string };
+        env: { SILE_VERSION: `v${string}` };
       }
-    ).env.SILE_VERSION,
+    ).env.SILE_VERSION.replace(/^v/, ""),
   };
 }
 

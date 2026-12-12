@@ -39,7 +39,7 @@ def main [
     # 让SILE保留条目顺序
     # SILE支持用`\nocite{…}`或`\printbibliography[cited=false]`列出全部条目，但Lua表不保留插入顺序，需要另外存储顺序
     (
-        open --raw /usr/share/sile/packages/bibtex/support/bibparser.lua
+        open --raw ([(readlink --canonicalize (which sile).0.path), '../../share/sile/packages/bibtex/support/bibparser.lua'] | path join)
         | str replace 'local function parseBibtex (fn, biblio)' 'local function parseBibtex (fn, biblio, keyOrder)'
         | str replace 'biblio[ent.label] = consolidateEntry(entry, ent.label)' {|line| "keyOrder[i] = ent.label\n" + $line }
         | save --force patched-bibparser.lua
