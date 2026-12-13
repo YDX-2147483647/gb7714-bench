@@ -12,6 +12,14 @@ Changes to the processors that do not affect the results are marked with 👻.
 
 ## [Unreleased]
 
+### Added
+
+Processors:
+
+- Add sile. ([#72](https://github.com/YDX-2147483647/gb7714-bench/pull/72))
+
+  SILE is a typesetting system created in 2012. It comes with a few standard packages written in Lua, and one of them can produce citations and references from Bib(La)TeX `.bib` files and CSL styles.
+
 ### Fixed
 
 Styles:

@@ -247,6 +247,26 @@ function VersionTable({ versions }: { versions: Versions }): JSX.Element {
         </tr>
         <tr>
           <td>
+            <Processor name="sile" />
+          </td>
+          <td>
+            <a
+              href="https://github.com/YDX-2147483647/gb7714-bench/blob/main/.github/workflows/ci.yaml"
+              target="_blank"
+              rel="noopener"
+            >
+              {versions.ci.sile}
+            </a>
+          </td>
+          <td>
+            <Badge kind="git-hub-release" pkg="sile-typesetter/sile" />
+          </td>
+          <td>
+            <Badge kind="git-hub-release-date" pkg="sile-typesetter/sile" />
+          </td>
+        </tr>
+        <tr>
+          <td>
             <Processor name="citum" />
           </td>
           <td>
