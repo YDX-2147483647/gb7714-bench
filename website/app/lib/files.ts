@@ -305,7 +305,8 @@ if (import.meta.vitest) {
     `);
     expect(sections[0].notes).toMatchInlineSnapshot(`
       "示例[2]中的「編」在原文是张图片。
-      示例[4]中 Рябиновсе 原文如此。按常理推断，应为 Рябиновое。"
+      示例[4]题名中的 Рябиновсе 原文如此。按常理推断，应为 Рябиновое。
+      示例[4]刊名中的 Отечественная Геология 原文如此。按照国标 §5.6 按资源本身文种习惯使用大写字母的精神，此处 Г 应按俄文习惯采用小写 г。"
     `);
     expect(sections[0].entries.length).toMatchInlineSnapshot(`4`);
     expect(sections[0].entries[0]).toMatchInlineSnapshot(`

@@ -12,6 +12,12 @@ Changes to the processors that do not affect the results are marked with 👻.
 
 ## [Unreleased]
 
+### Changed
+
+Data:
+
+- 👻 Update [from 2026-12-11 `a0f52e8` to 2026-12-19 `2cc19c5`](https://github.com/typst-doc-cn/bib-csl-dev-data/pull/11). ([#74](https://github.com/YDX-2147483647/gb7714-bench/pull/74))
+
 ## [2026-12-18](https://github.com/YDX-2147483647/gb7714-bench/releases/tag/2026-12-18)
 
 ### Added
