@@ -227,6 +227,18 @@ function VersionTable({ versions }: { versions: Versions }): JSX.Element {
         </tr>
         <tr>
           <td>
+            <Processor name="typst-bibst" />
+          </td>
+          <td>
+            <TypstLocalPkg version={versions.typst.bibst} />
+          </td>
+          <td>N/A</td>
+          <td>
+            <Badge kind="git-hub-last-commit" pkg="MoFChen/bibst" />
+          </td>
+        </tr>
+        <tr>
+          <td>
             <Processor name="pandoc" />
           </td>
           <td>

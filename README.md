@@ -73,6 +73,7 @@
   - GB7714-bilingual: [typst-gb7714-bilingual](./processors/typst-gb7714-bilingual.nu) ([Typst Universe](https://typst.app/universe/package/gb7714-bilingual))
   - Citrus: [typst-citrus](./processors/typst-citrus.nu) 🔮 ([Typst Universe](https://typst.app/universe/package/citrus)，又名 citeproc-typst)
   - Omni: [typst-omni-gb7714](./processors/typst-omni-gb7714.nu) ([GitHub](https://github.com/typst-omni-gb7714/omni-gb7714)，尚未发布于 Typst Universe)
+  - Bibst: [typst-bibst](./processors/typst-bibst.nu) ([GitHub](https://github.com/MoFChen/bibst)，尚未发布于 Typst Universe)
 
   其实 Typst 系列还有 [Citext](https://github.com/Shuenhoy/citext)。不过其技术栈与 Zotero 基本相同，只是运行 JavaScript 的方式不同，所以估计其文献处理结果与 Zotero 完全一致，不必专门测试。
 

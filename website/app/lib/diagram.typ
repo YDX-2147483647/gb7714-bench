@@ -37,9 +37,10 @@
     sile: black, // https://sile-typesetter.org/images/logo.png
     typst: rgb("#239DAD"), // https://simpleicons.org/?q=typst
     typst-modern-nju-thesis: rgb("#63065f"), // https://www.nju.edu.cn
+    typst-bibst: rgb("#883b38"), // https://mofchen.github.io/nenust/ `--red`
     typst-omni-gb7714: orange,
     typst-citrus: rgb("#ca8a04"),
-    typst-gb7714-bilingual: rgb("#991b1b"),
+    typst-gb7714-bilingual: rgb("#ac96d3"),
   )
 
   let max-metric = calc.min(

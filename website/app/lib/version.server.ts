@@ -6,10 +6,11 @@ import { readRepoFile } from "./util.server";
 type Version = string;
 
 type TypstLocalPkgName =
-  | "omni-gb7714"
+  | "bibst"
+  | "citrus"
   | "gb7714-bilingual"
   | "modern-nju-thesis"
-  | "citrus";
+  | "omni-gb7714";
 
 export type Versions = {
   zotero: {
