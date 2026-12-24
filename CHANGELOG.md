@@ -20,6 +20,14 @@ Processors:
 
   [Bibst](https://github.com/MoFChen/bibst) is the processor used by a [Typst template for Northeast Normal University (NENU)](https://github.com/MoFChen/nenust).
 
+### Changed
+
+Processors:
+
+- citum: 👻 Update from v0.84.1 to [v0.85.0](https://github.com/citum/citum-core/releases/tag/v0.85.0). ([#75](https://github.com/YDX-2147483647/gb7714-bench/pull/75))
+
+- pandoc: 👻 Update from v3.14 to [v3.15](https://github.com/jgm/pandoc/releases/tag/3.15). ([#75](https://github.com/YDX-2147483647/gb7714-bench/pull/75))
+
 ## [2026-12-19](https://github.com/YDX-2147483647/gb7714-bench/releases/tag/2026-12-19)
 
 ### Changed
