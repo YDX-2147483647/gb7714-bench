@@ -33,6 +33,7 @@ export function humanizeResultKey(key: Result.Key): string {
     pandoc: "Pandoc",
     sile: "SILE",
     typst: "Typst",
+    "typst-bibst": "Bibst",
     "typst-citrus": "Citrus",
     "typst-gb7714-bilingual": "GB7714-bilingual",
     "typst-modern-nju-thesis": "NJU",

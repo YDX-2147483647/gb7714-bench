@@ -36,24 +36,22 @@ export function compareKey(
       ["original.toml", "bib", "json"],
       ["builtin", "better"],
     ])(aSource, bSource);
-  } else {
-    return compareByKeywords([
-      [
-        // 2025 styles
-        "zotero/gb-7714-2025",
-        "bibtex",
-        "biblatex",
-        "gb-7714-2025",
-        "typst-gb7714-bilingual",
-        // 2015 styles
-        "zotero/gb-7714-2015",
-        "gb-7714-2015",
-        "typst-omni-gb7714",
-      ],
-      ["lua", "pandoc", "typst/", "typst-", "citum", "sile"],
-      ["compliant", "extended"],
-    ])(aRest.join("/"), bRest.join("/"));
   }
+
+  // Put 2015 styles at last
+  const [aOld, bOld] = [aRest, bRest].map((rest) =>
+    Number(rest[rest.length - 1].startsWith("gb-7714-2015-")),
+  );
+  if (aOld !== bOld) {
+    return aOld - bOld;
+  }
+
+  return compareByKeywords([
+    ["zotero", "bibtex", "biblatex", "lua", "pandoc", "typst/", "typst-"],
+    ["typst-omni-gb7714", "typst-bibst"],
+    ["citum", "sile"],
+    ["compliant", "extended"],
+  ])(aRest.join("/"), bRest.join("/"));
 }
 
 if (import.meta.vitest) {
@@ -126,8 +124,11 @@ if (import.meta.vitest) {
         "GB-T_7714—2025.better.bib/biblatex-gb7714-2025/default.txt",
         "GB-T_7714—2025.better.bib/citeproc-lua/gb-7714-2025-numeric.compliant.txt",
         "GB-T_7714—2025.better.bib/citeproc-lua/gb-7714-2025-numeric.extended.txt",
+        "GB-T_7714—2025.better.bib/citum/gb-7714-2025-numeric.compliant.txt",
         "GB-T_7714—2025.better.bib/gbt7714-bibtex-style/default.txt",
         "GB-T_7714—2025.better.bib/pandoc/gb-7714-2025-numeric.compliant.txt",
+        "GB-T_7714—2025.better.bib/sile/gb-7714-2025-numeric.compliant.txt",
+        "GB-T_7714—2025.better.bib/typst-bibst/default.txt",
         "GB-T_7714—2025.better.bib/typst-citrus/gb-7714-2025-numeric.compliant.txt",
         "GB-T_7714—2025.better.bib/typst-citrus/gb-7714-2025-numeric.extended.txt",
         "GB-T_7714—2025.better.bib/typst-gb7714-bilingual/default.txt",
@@ -154,13 +155,16 @@ if (import.meta.vitest) {
         "GB-T_7714—2025.better.bib/citeproc-lua/gb-7714-2025-numeric.extended.txt",
         "GB-T_7714—2025.better.bib/pandoc/gb-7714-2025-numeric.compliant.txt",
         "GB-T_7714—2025.better.bib/typst/gb-7714-2025-numeric.compliant.txt",
+        "GB-T_7714—2025.better.bib/typst-omni-gb7714/default.txt",
+        "GB-T_7714—2025.better.bib/typst-bibst/default.txt",
         "GB-T_7714—2025.better.bib/typst-citrus/gb-7714-2025-numeric.compliant.txt",
         "GB-T_7714—2025.better.bib/typst-citrus/gb-7714-2025-numeric.extended.txt",
         "GB-T_7714—2025.better.bib/typst-gb7714-bilingual/default.txt",
+        "GB-T_7714—2025.better.bib/citum/gb-7714-2025-numeric.compliant.txt",
+        "GB-T_7714—2025.better.bib/sile/gb-7714-2025-numeric.compliant.txt",
         "GB-T_7714—2025.better.bib/zotero/gb-7714-2015-numeric.compliant.txt",
         "GB-T_7714—2025.better.bib/typst/gb-7714-2015-numeric.compliant.txt",
         "GB-T_7714—2025.better.bib/typst-modern-nju-thesis/gb-7714-2015-numeric.compliant.txt",
-        "GB-T_7714—2025.better.bib/typst-omni-gb7714/default.txt",
         "GB-T_7714—2025.builtin.json/zotero/gb-7714-2025-numeric.compliant.txt",
       ]);
     });

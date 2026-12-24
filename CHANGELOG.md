@@ -12,6 +12,14 @@ Changes to the processors that do not affect the results are marked with 👻.
 
 ## [Unreleased]
 
+### Added
+
+Processors:
+
+- Add typst-bibst. ([#78](https://github.com/YDX-2147483647/gb7714-bench/pull/78))
+
+  [Bibst](https://github.com/MoFChen/bibst) is the processor used by a [Typst template for Northeast Normal University (NENU)](https://github.com/MoFChen/nenust).
+
 ## [2026-12-19](https://github.com/YDX-2147483647/gb7714-bench/releases/tag/2026-12-19)
 
 ### Changed
