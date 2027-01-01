@@ -19,15 +19,15 @@ export function MarkdownPage({
 }): JSX.Element {
   return (
     <main className="mx-auto mb-16 p-4 lg:px-8">
-      <header className="rounded-2xl border border-stroke bg-card p-5 shadow">
+      <header className="border-stroke bg-card rounded-2xl border p-5 shadow">
         {/* Copy the max-width of .prose */}
         <div className="mx-auto max-w-[65ch]">
-          <p className="font-bold text-accent text-sm">GB/T 7714 Benchmark</p>
-          <h1 className="my-2 font-bold text-3xl">{heading}</h1>
-          {description && <p className="my-1 text-ink-soft">{description}</p>}
+          <p className="text-accent text-sm font-bold">GB/T 7714 Benchmark</p>
+          <h1 className="my-2 text-3xl font-bold">{heading}</h1>
+          {description && <p className="text-ink-soft my-1">{description}</p>}
         </div>
       </header>
-      <div className="my-4 overflow-clip rounded-2xl border border-stroke bg-card p-4 shadow">
+      <div className="border-stroke bg-card my-4 overflow-clip rounded-2xl border p-4 shadow">
         <div className="prose mx-auto">
           <Markdown
             remarkPlugins={[

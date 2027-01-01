@@ -47,23 +47,23 @@ export default function EntryHome({ loaderData }: Route.ComponentProps) {
 
   return (
     <main className="mx-auto mb-16 p-4 lg:px-8">
-      <header className="rounded-2xl border border-stroke bg-card p-5 shadow">
-        <p className="font-bold text-accent text-sm">GB/T 7714 Benchmark</p>
-        <h1 className="my-2 font-bold text-3xl">逐条目浏览</h1>
+      <header className="border-stroke bg-card rounded-2xl border p-5 shadow">
+        <p className="text-accent text-sm font-bold">GB/T 7714 Benchmark</p>
+        <h1 className="my-2 text-3xl font-bold">逐条目浏览</h1>
         <p className="text-ink-soft">
           按 GB/T 7714—2025 章节示例顺序，逐条目浏览数据源与处理结果。
         </p>
       </header>
 
-      <nav className="my-4 overflow-clip rounded-2xl border border-stroke bg-card shadow">
-        <h2 className="border-stroke border-b border-dashed bg-bg p-4 font-bold text-xl">
+      <nav className="border-stroke bg-card my-4 overflow-clip rounded-2xl border shadow">
+        <h2 className="border-stroke bg-bg border-b border-dashed p-4 text-xl font-bold">
           目录
         </h2>
         <ol className="mb-2">
           {outline.map(({ chapter, children }) => (
             <li
               key={chapter}
-              className="block border-stroke border-t border-dashed px-6 py-2"
+              className="border-stroke block border-t border-dashed px-6 py-2"
             >
               <p>{chapter}</p>
               <ol className="my-2 flex flex-wrap gap-2 pl-3">
@@ -71,7 +71,7 @@ export default function EntryHome({ loaderData }: Route.ComponentProps) {
                   <li key={heading}>
                     <Link
                       to={`#${encodeEntryId(firstId)}`}
-                      className="rounded border border-stroke bg-bg-dark px-2 py-1 text-xs hover:bg-bg-dark-hover focus:bg-bg-dark-hover"
+                      className="border-stroke bg-bg-dark hover:bg-bg-dark-hover focus:bg-bg-dark-hover rounded border px-2 py-1 text-xs"
                     >
                       {heading}
                     </Link>
@@ -83,19 +83,19 @@ export default function EntryHome({ loaderData }: Route.ComponentProps) {
         </ol>
       </nav>
 
-      <div className="my-4 grid overflow-clip rounded-2xl border border-stroke bg-card shadow">
+      <div className="border-stroke bg-card my-4 grid overflow-clip rounded-2xl border shadow">
         {sections.map((section) => (
           <section
             className="border-stroke border-t first:border-t-0"
             key={section.idPrefix}
           >
-            <header className="sticky top-0 border-stroke border-b border-dashed bg-bg p-4 pb-2">
+            <header className="border-stroke bg-bg sticky top-0 border-b border-dashed p-4 pb-2">
               <p className="text-accent text-sm">
                 <code>{section.idPrefix}</code>
               </p>
               <h2 className="my-2 text-lg">{section.headings.join(" → ")}</h2>
               {section.notes?.split("\n").map((par) => (
-                <p key={par} className="pb-1 text-ink-soft text-sm">
+                <p key={par} className="text-ink-soft pb-1 text-sm">
                   {par}
                 </p>
               ))}
@@ -110,7 +110,7 @@ export default function EntryHome({ loaderData }: Route.ComponentProps) {
                   id={encodeEntryId(entry.id)}
                 >
                   <Link
-                    className="grid grid-cols-[auto_1fr] gap-4 border-stroke border-t border-dashed p-4 transition-colors duration-150 hover:bg-bg-dark focus:bg-bg-dark"
+                    className="border-stroke hover:bg-bg-dark focus:bg-bg-dark grid grid-cols-[auto_1fr] gap-4 border-t border-dashed p-4 transition-colors duration-150"
                     to={`/entry/${encodeEntryId(entry.id)}/`}
                   >
                     <code className="font-semibold">
@@ -118,11 +118,11 @@ export default function EntryHome({ loaderData }: Route.ComponentProps) {
                     </code>
                     <span className="grid gap-2">
                       <span>{entry.meta.name}</span>
-                      <span className="flex flex-wrap gap-2 text-ink-soft text-xs">
+                      <span className="text-ink-soft flex flex-wrap gap-2 text-xs">
                         {[entry.id, entry.meta.entryType].map((tag) => (
                           <code
                             key={tag}
-                            className="rounded-full border border-stroke px-2 py-0.5"
+                            className="border-stroke rounded-full border px-2 py-0.5"
                           >
                             {tag}
                           </code>

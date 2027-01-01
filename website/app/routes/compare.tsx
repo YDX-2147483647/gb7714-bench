@@ -96,12 +96,12 @@ export default function CompareTool(_: Route.ComponentProps) {
 
   return (
     <main className="mx-auto mb-16 p-4 lg:px-8">
-      <header className="rounded-2xl border border-stroke bg-card p-5 shadow">
-        <p className="font-bold text-accent text-sm">GB/T 7714 Benchmark</p>
-        <h1 className="my-2 font-bold text-3xl">
+      <header className="border-stroke bg-card rounded-2xl border p-5 shadow">
+        <p className="text-accent text-sm font-bold">GB/T 7714 Benchmark</p>
+        <h1 className="my-2 text-3xl font-bold">
           比较「数据源 · 引擎 · 样式」组合
         </h1>
-        <p className="my-1 text-ink-soft">
+        <p className="text-ink-soft my-1">
           处理结果由数据源、引擎、样式三者共同决定。数据源提供文献信息，引擎实现文献著录，样式控制著录项目与格式。
         </p>
         <p className="text-ink-soft">
@@ -109,13 +109,13 @@ export default function CompareTool(_: Route.ComponentProps) {
         </p>
       </header>
 
-      <div className="my-4 overflow-clip rounded-2xl border border-stroke bg-card shadow">
+      <div className="border-stroke bg-card my-4 overflow-clip rounded-2xl border shadow">
         <div className="my-3 grid grid-cols-1 gap-3 px-4">
           <div>
             <label>
               参考：
               <select
-                className="max-w-full rounded border border-stroke bg-white px-2 py-1 text-ink text-sm"
+                className="border-stroke text-ink max-w-full rounded border bg-white px-2 py-1 text-sm"
                 value={refKey}
                 onChange={(e) => setRefKey(e.target.value as Result.Key)}
               >
@@ -126,13 +126,13 @@ export default function CompareTool(_: Route.ComponentProps) {
                 ))}
               </select>
             </label>
-            <p className="my-1 text-ink-soft text-xs">{refKey}</p>
+            <p className="text-ink-soft my-1 text-xs">{refKey}</p>
           </div>
           <div>
             <label>
               待测：
               <select
-                className="max-w-full rounded border border-stroke bg-white px-2 py-1 text-ink text-sm"
+                className="border-stroke text-ink max-w-full rounded border bg-white px-2 py-1 text-sm"
                 value={actualKey}
                 onChange={(e) => setActualKey(e.target.value as Result.Key)}
               >
@@ -143,7 +143,7 @@ export default function CompareTool(_: Route.ComponentProps) {
                 ))}
               </select>
             </label>
-            <p className="my-1 text-ink-soft text-xs">{actualKey}</p>
+            <p className="text-ink-soft my-1 text-xs">{actualKey}</p>
           </div>
         </div>
         <fieldset className="my-3 grid grid-cols-[auto_1fr] px-4">
@@ -165,8 +165,8 @@ export default function CompareTool(_: Route.ComponentProps) {
         </fieldset>
       </div>
 
-      <article className="my-4 overflow-clip rounded-2xl border border-stroke bg-card shadow">
-        <h2 className="border-stroke border-b bg-bg-dark px-4 py-3">
+      <article className="border-stroke bg-card my-4 overflow-clip rounded-2xl border shadow">
+        <h2 className="border-stroke bg-bg-dark border-b px-4 py-3">
           统计数字
         </h2>
         <div className="my-3 w-full px-4">
@@ -175,8 +175,8 @@ export default function CompareTool(_: Route.ComponentProps) {
         </div>
       </article>
 
-      <article className="my-4 overflow-clip rounded-2xl border border-stroke bg-card shadow">
-        <h2 className="border-stroke border-b bg-bg-dark px-4 py-3">
+      <article className="border-stroke bg-card my-4 overflow-clip rounded-2xl border shadow">
+        <h2 className="border-stroke bg-bg-dark border-b px-4 py-3">
           详细结果
         </h2>
         <DiffControl
@@ -196,12 +196,12 @@ export default function CompareTool(_: Route.ComponentProps) {
         <div>
           {resultsSorted.map(({ entryId, refValue, actualValue }) => (
             <section key={entryId} className="my-3 px-4">
-              <h3 className="mb-1 text-ink-soft text-xs">
+              <h3 className="text-ink-soft mb-1 text-xs">
                 <Link
                   to={`/entry/${encodeEntryId(entryId)}/`}
                   target="_blank"
                   title="单独查看条目"
-                  className="rounded px-1 hover:bg-bg-dark hover:shadow-inner focus:bg-bg-dark focus:shadow-inner"
+                  className="hover:bg-bg-dark focus:bg-bg-dark rounded px-1 hover:shadow-inner focus:shadow-inner"
                 >
                   <code className="mr-1">{entryId}</code>
                   <span className="sr-only">单独查看条目</span>

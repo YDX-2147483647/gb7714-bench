@@ -68,13 +68,13 @@ export default function EntryDetail({ loaderData }: Route.ComponentProps) {
 
   return (
     <main className="mx-auto mb-16 grid gap-4 p-4 lg:px-8">
-      <header className="grid gap-2 rounded-2xl border border-stroke bg-card p-5 shadow">
+      <header className="border-stroke bg-card grid gap-2 rounded-2xl border p-5 shadow">
         <p className="flex flex-wrap items-baseline gap-2 text-sm">
           <span className="text-accent">条目 [{entry.canonicalIndex + 1}]</span>
           {[entry.id, entry.meta.entryType].map((tag) => (
             <code
               key={tag}
-              className="rounded-full border border-stroke px-2 py-0.5 text-ink-soft"
+              className="border-stroke text-ink-soft rounded-full border px-2 py-0.5"
             >
               {tag}
             </code>
@@ -102,7 +102,7 @@ export default function EntryDetail({ loaderData }: Route.ComponentProps) {
             return (
               <Link
                 key={to}
-                className="rounded border border-stroke bg-bg-dark px-2 py-1 text-xs hover:bg-bg-dark-hover focus:bg-bg-dark-hover"
+                className="border-stroke bg-bg-dark hover:bg-bg-dark-hover focus:bg-bg-dark-hover rounded border px-2 py-1 text-xs"
                 to={to}
               >
                 {body}
@@ -113,17 +113,17 @@ export default function EntryDetail({ loaderData }: Route.ComponentProps) {
       </header>
 
       <section className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:gap-3">
-        <article className="overflow-clip rounded-2xl border border-stroke bg-card shadow lg:rounded-br-none">
-          <div className="flex items-baseline justify-between border-stroke border-b bg-bg-dark px-4 py-3">
+        <article className="border-stroke bg-card overflow-clip rounded-2xl border shadow lg:rounded-br-none">
+          <div className="border-stroke bg-bg-dark flex items-baseline justify-between border-b px-4 py-3">
             <h2>数据源</h2>
             <p className="text-ink-soft text-sm">
               国标原文 + {entry.sources.length} 种格式
             </p>
           </div>
-          <div className="lg:scrollbar-thin lg:sticky lg:top-0 lg:h-screen lg:overflow-y-auto">
+          <div className="lg:sticky lg:top-0 lg:h-screen lg:scrollbar-thin lg:overflow-y-auto">
             <section className="px-4 py-2">
               <h3 className="my-1">国标原文</h3>
-              <p className="my-1 text-ink-soft text-xs">
+              <p className="text-ink-soft my-1 text-xs">
                 GB-T_7714—2025.original.toml
               </p>
               <div className="my-2 px-2 text-sm">
@@ -151,7 +151,7 @@ export default function EntryDetail({ loaderData }: Route.ComponentProps) {
                 key={key}
               >
                 <h3 className="my-1">{humanizeSourceKey(key)}</h3>
-                <p className="my-1 text-ink-soft text-xs">{key}</p>
+                <p className="text-ink-soft my-1 text-xs">{key}</p>
                 {renderSourceItem(
                   key,
                   value,
@@ -165,8 +165,8 @@ export default function EntryDetail({ loaderData }: Route.ComponentProps) {
           </div>
         </article>
 
-        <article className="overflow-clip rounded-2xl border border-stroke bg-card shadow lg:rounded-bl-none">
-          <div className="flex items-baseline justify-between border-stroke border-b bg-bg-dark px-4 py-3">
+        <article className="border-stroke bg-card overflow-clip rounded-2xl border shadow lg:rounded-bl-none">
+          <div className="border-stroke bg-bg-dark flex items-baseline justify-between border-b px-4 py-3">
             <h2>处理结果</h2>
             <p className="text-ink-soft text-sm">
               {entry.results.length} 种「数据源 · 引擎 · 样式」组合
@@ -198,7 +198,7 @@ export default function EntryDetail({ loaderData }: Route.ComponentProps) {
                     </button>
                   )}
                 </h3>
-                <p className="mt-1 mb-2 text-ink-soft text-xs">{key}</p>
+                <p className="text-ink-soft mt-1 mb-2 text-xs">{key}</p>
                 <ResultItem
                   actualKey={key}
                   actualValue={value}
@@ -245,7 +245,7 @@ export function ErrorBoundary({
   if (isRouteErrorResponse(error) && error.status === 404) {
     return (
       <main className="mx-auto max-w-max p-8">
-        <section className="grid gap-4 overflow-clip rounded-2xl border border-stroke bg-card p-5 shadow">
+        <section className="border-stroke bg-card grid gap-4 overflow-clip rounded-2xl border p-5 shadow">
           <p className="text-accent">
             {error.status} {error.statusText}
           </p>
@@ -268,7 +268,7 @@ export function ErrorBoundary({
 
           <p>
             <Link
-              className="rounded border border-stroke bg-bg-dark px-2 py-1 text-xs hover:bg-bg-dark-hover focus:bg-bg-dark-hover"
+              className="border-stroke bg-bg-dark hover:bg-bg-dark-hover focus:bg-bg-dark-hover rounded border px-2 py-1 text-xs"
               to="/entry/"
             >
               返回条目索引

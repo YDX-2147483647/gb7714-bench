@@ -52,7 +52,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <SiteAnalytics />
       </head>
       <body>
-        <header className="mx-8 mt-4 grid grid-cols-[1fr_auto] text-ink-soft lg:mx-10">
+        <header className="text-ink-soft mx-8 mt-4 grid grid-cols-[1fr_auto] lg:mx-10">
           <p className="content-end text-sm">
             最后更新于{" "}
             <a
@@ -73,7 +73,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
               <Link
                 to="/"
                 title="返回首页"
-                className="m-0.5 rounded p-0.5 hover:bg-bg-dark hover:shadow-inner focus:bg-bg-dark focus:shadow-inner"
+                className="hover:bg-bg-dark focus:bg-bg-dark m-0.5 rounded p-0.5 hover:shadow-inner focus:shadow-inner"
               >
                 <span className="sr-only">返回首页</span>
                 <Icon path={mdiHomeOutline} />
@@ -103,7 +103,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
                   key={href}
                   target="_blank"
                   rel="noopener"
-                  className="m-0.5 rounded p-0.5 hover:bg-bg-dark hover:shadow-inner focus:bg-bg-dark focus:shadow-inner"
+                  className="hover:bg-bg-dark focus:bg-bg-dark m-0.5 rounded p-0.5 hover:shadow-inner focus:shadow-inner"
                 >
                   <span className="sr-only">{title}</span>
                   <Icon path={icon} />
@@ -113,7 +113,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </nav>
         </header>
         {isNavigating && (
-          <div className="fixed inset-0 z-50 grid size-full place-items-center bg-bg/20 text-9xl backdrop-blur-xs">
+          <div className="bg-bg/20 fixed inset-0 z-50 grid size-full place-items-center text-9xl backdrop-blur-xs">
             <Icon path={mdiLoading} spin={true} />
           </div>
         )}

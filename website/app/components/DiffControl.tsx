@@ -30,7 +30,7 @@ export function DiffControl<T extends Result.Key | null>({
 }>): JSX.Element {
   const { refKey, shouldNormalize, ignoreCase } = option;
   return (
-    <div className="sticky top-0 border-stroke border-b border-dashed bg-bg p-4 text-ink text-sm">
+    <div className="border-stroke bg-bg text-ink sticky top-0 border-b border-dashed p-4 text-sm">
       {refKey ? (
         <>
           <p className="mb-2 flex items-center justify-between">
@@ -41,7 +41,7 @@ export function DiffControl<T extends Result.Key | null>({
             {canDisable && (
               <button
                 type="button"
-                className="mx-2 -my-2 rounded border border-stroke bg-bg-dark px-2 py-1 text-xs hover:bg-bg-dark-hover focus:bg-bg-dark-hover"
+                className="border-stroke bg-bg-dark hover:bg-bg-dark-hover focus:bg-bg-dark-hover mx-2 -my-2 rounded border px-2 py-1 text-xs"
                 onClick={() => onChange({ ...option, refKey: null as T })}
               >
                 退出对比
