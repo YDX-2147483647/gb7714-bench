@@ -106,27 +106,27 @@ export function CountsLegend({
   if (form === "concise") {
     return (
       <span>
-        <span className="-mx-0.5 border-green-400 border-b-2 px-0.5">
+        <span className="-mx-0.5 border-b-2 border-green-400 px-0.5">
           {counts.exact}
         </span>
         {", "}
-        <span className="-mx-0.5 border-sky-400 border-b-2 px-0.5">
+        <span className="-mx-0.5 border-b-2 border-sky-400 px-0.5">
           {counts.letterCaseOnly}
         </span>
         {" | "}
-        <span className="-mx-0.5 border-yellow-300 border-b-2 px-0.5">
+        <span className="-mx-0.5 border-b-2 border-yellow-300 px-0.5">
           {counts.lessThanThree}
         </span>
         {", "}
-        <span className="-mx-0.5 border-amber-400 border-b-2 px-0.5">
+        <span className="-mx-0.5 border-b-2 border-amber-400 px-0.5">
           {counts.lessThanTen}
         </span>
         {", "}
-        <span className="-mx-0.5 border-red-600 border-b-2 px-0.5">
+        <span className="-mx-0.5 border-b-2 border-red-600 px-0.5">
           {counts.lessThanMax}
         </span>
         {" | "}
-        <span className="-mx-0.5 border-purple-800 border-b-2 px-0.5">
+        <span className="-mx-0.5 border-b-2 border-purple-800 px-0.5">
           {counts.disaster}
         </span>
       </span>
@@ -137,29 +137,29 @@ export function CountsLegend({
     <div className="prose my-3 max-w-full">
       <p>
         {counts.total} 条文献统一标点符号编码方式后，待测与参考有{" "}
-        <span className="underline decoration-3 decoration-green-400">
+        <span className="underline decoration-green-400 decoration-3">
           {counts.exact} 条
         </span>
         完全一致、
-        <span className="underline decoration-3 decoration-sky-400">
+        <span className="underline decoration-sky-400 decoration-3">
           {counts.letterCaseOnly} 条
         </span>
         不完全一致但只有大小写差异；
         <br />
         其余文献忽略大小写统计差异字符数（Levenshtein 距离），
-        <span className="underline decoration-3 decoration-yellow-300">
+        <span className="underline decoration-yellow-300 decoration-3">
           {counts.lessThanThree} 条
         </span>
         只差一两字，
-        <span className="underline decoration-3 decoration-amber-400">
+        <span className="underline decoration-amber-400 decoration-3">
           {counts.lessThanTen} 条
         </span>
         相差三至九字，
-        <span className="underline decoration-3 decoration-red-600">
+        <span className="underline decoration-red-600 decoration-3">
           {counts.lessThanMax} 条
         </span>
         相差十字以上但不满 {MAX_DISTANCE} 字，
-        <span className="underline decoration-3 decoration-purple-800">
+        <span className="underline decoration-purple-800 decoration-3">
           {counts.disaster} 条
         </span>
         相差 {MAX_DISTANCE} 字以上。（{MAX_DISTANCE} 是著录 DOI

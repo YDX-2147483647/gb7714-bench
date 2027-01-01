@@ -20,7 +20,7 @@ export function ResultItem({
     refKey !== null && shouldNormalize ? normalizeResult : (s: string) => s;
 
   return (
-    <div className="rounded-xl border border-stroke bg-bg-soft p-2 text-sm">
+    <div className="border-stroke bg-bg-soft rounded-xl border p-2 text-sm">
       {refValue === null || refKey === actualKey ? (
         <pre>{normalizeIfShould(actualValue)}</pre>
       ) : (
