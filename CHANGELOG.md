@@ -28,6 +28,10 @@ Processors:
 
 - pandoc: 👻 Update from v3.14 to [v3.15](https://github.com/jgm/pandoc/releases/tag/3.15). ([#75](https://github.com/YDX-2147483647/gb7714-bench/pull/75))
 
+- typst_etc: 👻 Update lxml from 6.1.3 to 6.2.1. ([#81](https://github.com/YDX-2147483647/gb7714-bench/pull/81))
+
+  The lxml package is used to parse the HTML compiled by Typst.
+
 ### Fixed
 
 - tex_etc: 👻 Correct the version pattern for LaTeX2e. ([#75](https://github.com/YDX-2147483647/gb7714-bench/pull/75))
