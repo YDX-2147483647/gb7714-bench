@@ -45,7 +45,7 @@ export def document-prelude []: nothing -> string {
 
 export const INFRA_VERSION_PATTERNS = [
   '^This is (LuaHBTeX, Version \d+\.\d+\.\d+ \(TeX Live \d{4}\)  \(format=lualatex \d{4}\.\d+\.\d+\))',
-  '^(LaTeX2e <\d{4}-\d{2}-\d{2}>)$',
+  '^(LaTeX2e <\d{4}-\d{2}-\d{2}>(?: patch level \d+)?)$',
   '^(L3 programming layer <\d{4}-\d{2}-\d{2}>)$',
   '^Document Class: (ctexart \d{4}/\d{2}/\d{2} v\d+\.\d+\.\d+) Chinese adapter for class article',
 ]
