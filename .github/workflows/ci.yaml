@@ -78,7 +78,7 @@ jobs:
       - run: pnpm install
         working-directory: processors/zotero
 
-      - uses: astral-sh/setup-uv@v10.2.0
+      - uses: astral-sh/setup-uv@v10.4.2
       - run: uv sync
         working-directory: processors/typst_etc
 
@@ -132,7 +132,7 @@ jobs:
         with:
           name: target-out
           path: target/out/
-      - uses: astral-sh/setup-uv@v10.2.0
+      - uses: astral-sh/setup-uv@v10.4.2
       - run: uv run scripts/diff_target_out.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
