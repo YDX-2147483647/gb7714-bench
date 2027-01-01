@@ -28,6 +28,12 @@ Processors:
 
 - pandoc: 👻 Update from v3.14 to [v3.15](https://github.com/jgm/pandoc/releases/tag/3.15). ([#75](https://github.com/YDX-2147483647/gb7714-bench/pull/75))
 
+### Fixed
+
+- tex_etc: 👻 Correct the version pattern for LaTeX2e. ([#75](https://github.com/YDX-2147483647/gb7714-bench/pull/75))
+
+  The previous pattern did not cover `LaTeX2e <2026-11-01> patch level 1`.
+
 ## [2026-12-19](https://github.com/YDX-2147483647/gb7714-bench/releases/tag/2026-12-19)
 
 ### Changed
