@@ -32,6 +32,8 @@ Processors:
 
   The lxml package is used to parse the HTML compiled by Typst.
 
+- zotero: Update `@citation-js/*` packages [from v0.9.0 to v0.9.2](https://github.com/citation-js/citation-js/compare/v0.9.0...v0.9.2). ([#88](https://github.com/YDX-2147483647/gb7714-bench/pull/88))
+
 ### Fixed
 
 - tex_etc: 👻 Correct the version pattern for LaTeX2e. ([#75](https://github.com/YDX-2147483647/gb7714-bench/pull/75))
