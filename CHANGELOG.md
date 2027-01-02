@@ -24,7 +24,7 @@ Processors:
 
 Processors:
 
-- citum: 👻 Update from v0.84.1 to [v0.85.0](https://github.com/citum/citum-core/releases/tag/v0.85.0). ([#75](https://github.com/YDX-2147483647/gb7714-bench/pull/75))
+- citum: 👻 Update from v0.84.1 to [v0.85.0](https://github.com/citum/citum-core/releases/tag/v0.85.0), and then to [v0.86.0](https://github.com/citum/citum-core/releases/tag/v0.86.0). ([#75](https://github.com/YDX-2147483647/gb7714-bench/pull/75), [#88](https://github.com/YDX-2147483647/gb7714-bench/pull/88))
 
 - pandoc: 👻 Update from v3.14 to [v3.15](https://github.com/jgm/pandoc/releases/tag/3.15). ([#75](https://github.com/YDX-2147483647/gb7714-bench/pull/75))
 
