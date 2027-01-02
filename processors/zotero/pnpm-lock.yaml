@@ -9,23 +9,23 @@ importers:
   .:
     dependencies:
       '@citation-js/core':
-        specifier: ^0.9.0
-        version: 0.9.0
+        specifier: ^0.9.2
+        version: 0.9.2
       '@citation-js/plugin-bibtex':
-        specifier: ^0.9.0
-        version: 0.9.0(@citation-js/core@0.9.0)
+        specifier: ^0.9.2
+        version: 0.9.2(@citation-js/core@0.9.2)
       '@citation-js/plugin-csl':
-        specifier: ^0.9.0
-        version: 0.9.0(@citation-js/core@0.9.0)
+        specifier: ^0.9.2
+        version: 0.9.2(@citation-js/core@0.9.2)
     devDependencies:
       '@types/node':
-        specifier: ^26.6.11
-        version: 26.6.11
+        specifier: ^26.6.12
+        version: 26.6.12
 
 packages:
 
-  '@citation-js/core@0.9.0':
-    resolution: {integrity: sha512-IIIfDFirx8B7eYiYIg412If3WVJAefJUS7IsAnkW3YSuThHK4fW9Ibog6wCqmT6pfXW1VM9wfGPFvO2J5k859A==}
+  '@citation-js/core@0.9.2':
+    resolution: {integrity: sha512-Q1DuFutEy+F7gKMl88MFyNk7a7WUbXEjGS8ngyzxqaHbi97FAHlkwG4tMX1q2WvDgufA7PurHUDcGUKm21KZaA==}
     engines: {node: '>=22.12.0'}
 
   '@citation-js/date@0.5.1':
@@ -36,20 +36,20 @@ packages:
     resolution: {integrity: sha512-brSPsjs2fOVzSnARLKu0qncn6suWjHVQtrqSUrnqyaRH95r/Ad4wPF5EsoWr+Dx8HzkCGb/ogmoAzfCsqlTwTQ==}
     engines: {node: '>=6'}
 
-  '@citation-js/plugin-bibtex@0.9.0':
-    resolution: {integrity: sha512-9n8EVP/kq+v7VuoWVI+p8SRE3KikQYd2c78NSRq9btC4b3XzuBA3qFI3uF6xyxbNLPtY7+Y4BQDayta2yrl1zQ==}
+  '@citation-js/plugin-bibtex@0.9.2':
+    resolution: {integrity: sha512-67H5JWVqAK4idzWML+xCeYZIfIY28s9xxpJa6qanFcQmBV5EAhPaKJ9X1klJ8S4Bay7XK+zjw/bgvQGNKRAy2w==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       '@citation-js/core': ^0.9.0
 
-  '@citation-js/plugin-csl@0.9.0':
-    resolution: {integrity: sha512-P0uxGr/rE9LaT5mY0T+Xh6JqDc+rdA7U3HDR/tLkiJ1ITRszQVhV9wBaOLc7vwCD+vuwh+m0Bha13hlgZEB7Ng==}
+  '@citation-js/plugin-csl@0.9.2':
+    resolution: {integrity: sha512-aw+fQ4FXMrtTtEZrT25avRQTUPfeR2WkBifEeGM2wQ3gyvjd5RunA72FK+1Rl1jWytJOlApq1M0jV8vuZ4KSBQ==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       '@citation-js/core': ^0.9.0
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   citeproc@2.5.0:
     resolution: {integrity: sha512-gCY1FpDCPnnCWiJ3gapf15+Vng43Idx/Yqd9s8vfPh7ghnTQjkYN75BOwoakSZGoMify9TeA3D8FigUGteAmJQ==}
@@ -70,7 +70,7 @@ packages:
 
 snapshots:
 
-  '@citation-js/core@0.9.0':
+  '@citation-js/core@0.9.2':
     dependencies:
       '@citation-js/date': 0.5.1
       '@citation-js/name': 0.4.2
@@ -80,20 +80,20 @@ snapshots:
 
   '@citation-js/name@0.4.2': {}
 
-  '@citation-js/plugin-bibtex@0.9.0(@citation-js/core@0.9.0)':
+  '@citation-js/plugin-bibtex@0.9.2(@citation-js/core@0.9.2)':
     dependencies:
-      '@citation-js/core': 0.9.0
+      '@citation-js/core': 0.9.2
       '@citation-js/date': 0.5.1
       '@citation-js/name': 0.4.2
       moo: 0.5.3
 
-  '@citation-js/plugin-csl@0.9.0(@citation-js/core@0.9.0)':
+  '@citation-js/plugin-csl@0.9.2(@citation-js/core@0.9.2)':
     dependencies:
-      '@citation-js/core': 0.9.0
+      '@citation-js/core': 0.9.2
       '@citation-js/date': 0.5.1
       citeproc: 2.5.0
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 

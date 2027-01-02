@@ -24,13 +24,15 @@ Processors:
 
 Processors:
 
-- citum: 👻 Update from v0.84.1 to [v0.85.0](https://github.com/citum/citum-core/releases/tag/v0.85.0). ([#75](https://github.com/YDX-2147483647/gb7714-bench/pull/75))
+- citum: 👻 Update from v0.84.1 to [v0.85.0](https://github.com/citum/citum-core/releases/tag/v0.85.0), and then to [v0.86.0](https://github.com/citum/citum-core/releases/tag/v0.86.0). ([#75](https://github.com/YDX-2147483647/gb7714-bench/pull/75), [#88](https://github.com/YDX-2147483647/gb7714-bench/pull/88))
 
 - pandoc: 👻 Update from v3.14 to [v3.15](https://github.com/jgm/pandoc/releases/tag/3.15). ([#75](https://github.com/YDX-2147483647/gb7714-bench/pull/75))
 
 - typst_etc: 👻 Update lxml from 6.1.3 to 6.2.1. ([#81](https://github.com/YDX-2147483647/gb7714-bench/pull/81))
 
   The lxml package is used to parse the HTML compiled by Typst.
+
+- zotero: Update `@citation-js/*` packages [from v0.9.0 to v0.9.2](https://github.com/citation-js/citation-js/compare/v0.9.0...v0.9.2). ([#88](https://github.com/YDX-2147483647/gb7714-bench/pull/88))
 
 ### Fixed
 

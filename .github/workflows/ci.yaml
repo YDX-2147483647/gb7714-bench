@@ -46,7 +46,7 @@ jobs:
           curl -fsSL https://github.com/citum/citum-core/releases/latest/download/install.sh | sh
           citum --version
         env:
-          CITUM_VERSION: v0.85.0
+          CITUM_VERSION: v0.86.0
 
       # The following two steps are only necessary for SILE, and SILE does not provide official support for Windows.
       # https://github.com/sile-typesetter/sile/issues/410
